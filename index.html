@@ -1,53 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>🤖 Free AI Chatbot</title>
-  <style>
-    body {
-      background-color: #111;
-      color: #fff;
-      font-family: Arial, sans-serif;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-    }
-    .chatbox {
-      width: 90%;
-      max-width: 400px;
-      background: #222;
-      padding: 20px;
-      border-radius: 10px;
-      box-shadow: 0 0 15px #000;
-      overflow-y: auto;
-      height: 70vh;
-    }
-    input {
-      width: 80%;
-      padding: 10px;
-      border: none;
-      border-radius: 8px;
-    }
-    button {
-      width: 18%;
-      padding: 10px;
-      background: dodgerblue;
-      color: white;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="chatbox" id="chatbox">
-    <h2>🤖 Free AI Chatbot</h2>
-  </div>
-  <div style="position: absolute; bottom: 30px;">
-    <input type="text" id="userInput" placeholder="Type your message..." />
-    <button onclick="sendMessage()">Send</button>
+  <div class="container">
+    <h1>🤖 Free AI Chatbot</h1>
+    <div id="chatbox" class="chatbox">
+      <p><i>Start chatting below...</i></p>
+    </div>
+    <div class="input-area">
+      <input type="text" id="userInput" placeholder="Type your message..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
   </div>
 
   <script src="script.js"></script>

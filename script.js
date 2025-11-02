@@ -1,4 +1,5 @@
-const API_URL = "https://ai-1p38.onrender.com";
+const API_URL = "https://ai-1p38.onrender.com";  // 👈 replace this with your Render backend URL
+
 async function sendMessage() {
   const input = document.getElementById("userInput");
   const chatbox = document.getElementById("chatbox");
@@ -15,7 +16,9 @@ async function sendMessage() {
       body: JSON.stringify({ message })
     });
     const data = await res.json();
-    chatbox.innerHTML += `<p><b>Bot:</b> ${data.reply}</p>`;
+
+    const reply = data.reply || "⚠️ No response from AI";
+    chatbox.innerHTML += `<p><b>Bot:</b> ${reply}</p>`;
     chatbox.scrollTop = chatbox.scrollHeight;
   } catch (err) {
     console.error(err);
